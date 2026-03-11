@@ -24,7 +24,7 @@ application startup point.
 @version 1.0
 */
 
-public class Main {
+public class UseCase1HotelBookingApp {
 
     /**
      * Application entry point.
